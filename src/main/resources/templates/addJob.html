@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Add Job</title></head>
+<body>
+    <h1>Add Job Post</h1>
+    <form action="/handleForm" method="post">
+        <label>Post ID: <input type="number" name="postId"/></label><br/>
+        <label>Profile: <input type="text" name="postProfile"/></label><br/>
+        <label>Description: <input type="text" name="postDesc"/></label><br/>
+        <label>Experience (years): <input type="number" name="reqExperience"/></label><br/>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
